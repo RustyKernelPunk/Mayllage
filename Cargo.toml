@@ -1,0 +1,12 @@
+[package]
+name = "hacka-collage"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8.8" 
+tower-http = "0.6.8"
+reqwest = "0.13.1"
+tokio = "1.49.0"
+serde_json = "1.0.149"
+serde = "1.0.228"
